@@ -1,0 +1,11 @@
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\bin\Debug\Some.exe.config
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\bin\Debug\Some.exe
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\bin\Debug\Some.pdb
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.csproj.AssemblyReference.cache
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.Properties.Resources.resources
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.sample.login.resources
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.csproj.GenerateResource.cache
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.csproj.CoreCompileInputs.cache
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.exe
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.pdb
+C:\Users\KATUKU SUSMITHA\source\repos\Some\Some\Some\obj\Debug\Some.exe.config
